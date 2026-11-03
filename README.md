@@ -2,7 +2,7 @@
 
 A fully local Retrieval-Augmented Generation system that turns PDFs into a searchable knowledge base and answers questions with page citations. If the documents don't support an answer, it refuses instead of guessing. It runs entirely on a CPU laptop, with no cloud APIs.
 
-> **Versions:** the original folder is v1. **`docintel-v2/` is the current version**, with hybrid retrieval, reranking, cited answers, OCR and an evaluation pipeline.
+> **Versions:** the original folder is v1. **`Enterprise-Knowledge-Intelligence-Platform-v2/` is the current version**, with hybrid retrieval, reranking, cited answers, OCR and an evaluation pipeline.
 
 ## Features
 - **PDF ingestion:** text with PyMuPDF, tables with pdfplumber, and scanned pages and charts with Tesseract OCR. Runs in background jobs, with hash-based deduplication.
@@ -12,8 +12,8 @@ A fully local Retrieval-Augmented Generation system that turns PDFs into a searc
 - **Abstention:** refuses questions the evidence doesn't cover.
 - **Evaluation pipeline:** retrieval, citation, grounding, numerical, abstention and latency metrics, plus failure analysis.
 - **Simple UI:** a plain HTML frontend, plus a FastAPI Swagger UI at `/docs`.
-- ![Cited answer and refusal](docintel-v2/docs/answer.png)
-- ![Evidence highlighted on the PDF page](docintel-v2/docs/evidence.png)
+- ![Cited answer and refusal](Enterprise-Knowledge-Intelligence-Platform-v2/docs/answer.png)
+- ![Evidence highlighted on the PDF page](Enterprise-Knowledge-Intelligence-Platform-v2/docs/evidence.png)
 
 ## Architecture
 ```
@@ -27,7 +27,7 @@ Question ─► BM25 + Dense ─► RRF fusion (top 30) ─► Cross-encoder rer
 
 ## Project structure
 ```
-docintel-v2/
+Enterprise-Knowledge-Intelligence-Platform-v2/
 ├── ingestion/      # PDF text, table and OCR extraction
 ├── chunking/       # splitting pages into chunks
 ├── embeddings/     # sentence-transformer embeddings
@@ -71,7 +71,7 @@ Run on a 120-page machine learning notes PDF with a **custom 60-question test se
 **Requirements:** Python 3.12, [Ollama](https://ollama.com), and [Tesseract OCR](https://github.com/UB-Mannheim/tesseract/wiki).
 
 ```
-cd docintel-v2
+cd Enterprise-Knowledge-Intelligence-Platform-v2
 python -m venv .venv
 .\.venv\Scripts\Activate.ps1
 pip install -r requirements.txt
@@ -93,3 +93,4 @@ Python · FastAPI · FAISS · rank-bm25 · Sentence-Transformers · PyTorch · P
 - Multi-chunk context for comparison questions
 - Lower the false-refusal rate by tuning the abstention threshold
 - GPU or quantized model for faster answers
+

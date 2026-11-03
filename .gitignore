@@ -1,7 +1,8 @@
 .venv/
 __pycache__/
-docintel-v2/data/documents/
-docintel-v2/data/index/
-docintel-v2/data/eval_workspace/
+Enterprise-Knowledge-Intelligence-Platform-v2/data/documents/
+Enterprise-Knowledge-Intelligence-Platform-v2/data/index/
+Enterprise-Knowledge-Intelligence-Platform-v2/data/eval_workspace/
 *.pdf
 .env
+
