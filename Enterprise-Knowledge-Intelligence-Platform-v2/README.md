@@ -302,7 +302,7 @@ pytest -q        # 29 tests, run in seconds, no models needed
 
 ---
 
-## How it works (for interviews)
+## How it works 
 
 ```
 UPLOAD   PDF → PyMuPDF text (+ headings) · pdfplumber tables → markdown · Tesseract OCR for scans
