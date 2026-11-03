@@ -12,6 +12,8 @@ A fully local Retrieval-Augmented Generation system that turns PDFs into a searc
 - **Abstention:** refuses questions the evidence doesn't cover.
 - **Evaluation pipeline:** retrieval, citation, grounding, numerical, abstention and latency metrics, plus failure analysis.
 - **Simple UI:** a plain HTML frontend, plus a FastAPI Swagger UI at `/docs`.
+- ![Cited answer and refusal](docintel-v2/docs/answer.png)
+- ![Evidence highlighted on the PDF page](docintel-v2/docs/evidence.png)
 
 ## Architecture
 ```
