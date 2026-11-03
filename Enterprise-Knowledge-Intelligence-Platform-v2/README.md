@@ -1,4 +1,4 @@
-# DocIntel: ask your PDFs, get answers with evidence
+# EKIP: ask your PDFs, get answers with evidence
 
 Ask questions about PDFs (policies, financial reports, procedures) in plain English. Every answer:
 
@@ -10,7 +10,7 @@ Ask questions about PDFs (policies, financial reports, procedures) in plain Engl
 
 A separate **evaluation command** (run from the terminal, not part of the web app) measures retrieval quality
 (Precision@K, Recall@K, MRR, NDCG), grounding, citations, completeness, numbers, abstention and latency on
-55 labelled questions.
+60 labelled questions.
 
 Everything runs on your laptop for free: FastAPI + Ollama (`qwen2.5:3b`) + open-source models. No Docker, no Node,
 no paid API.
