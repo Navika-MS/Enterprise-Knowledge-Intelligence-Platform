@@ -1,0 +1,1016 @@
+{
+ "description": "Labelled questions over the sample PDFs in samples/",
+ "questions": [
+  {
+   "id": "t01",
+   "question": "How many days of paid annual leave does a permanent employee get?",
+   "category": "text",
+   "answerable": true,
+   "relevant": [
+    {
+     "doc": "employee_handbook.pdf",
+     "page": 2
+    }
+   ],
+   "reference_answer": "24 days per calendar year.",
+   "key_points": [
+    "24 days"
+   ],
+   "expected_numbers": [
+    24
+   ]
+  },
+  {
+   "id": "t02",
+   "question": "How many unused annual leave days can be carried forward to the next year?",
+   "category": "text",
+   "answerable": true,
+   "relevant": [
+    {
+     "doc": "employee_handbook.pdf",
+     "page": 2
+    }
+   ],
+   "reference_answer": "Up to 5 days; the rest lapses on 31 March.",
+   "key_points": [
+    "5 days",
+    "31 March"
+   ],
+   "expected_numbers": [
+    5
+   ]
+  },
+  {
+   "id": "t03",
+   "question": "What are the core hours employees must be available?",
+   "category": "text",
+   "answerable": true,
+   "relevant": [
+    {
+     "doc": "employee_handbook.pdf",
+     "page": 1
+    }
+   ],
+   "reference_answer": "11:00 to 16:00.",
+   "key_points": [
+    "11:00",
+    "16:00"
+   ],
+   "expected_numbers": []
+  },
+  {
+   "id": "t04",
+   "question": "When is a medical certificate required for sick leave?",
+   "category": "text",
+   "answerable": true,
+   "relevant": [
+    {
+     "doc": "employee_handbook.pdf",
+     "page": 2
+    }
+   ],
+   "reference_answer": "For sick leave longer than 2 consecutive days.",
+   "key_points": [
+    "2 consecutive days"
+   ],
+   "expected_numbers": [
+    2
+   ]
+  },
+  {
+   "id": "t05",
+   "question": "How long is paid paternity leave and when must it be taken?",
+   "category": "text",
+   "answerable": true,
+   "relevant": [
+    {
+     "doc": "employee_handbook.pdf",
+     "page": 2
+    }
+   ],
+   "reference_answer": "4 weeks, within 6 months of the birth or adoption.",
+   "key_points": [
+    "4 weeks",
+    "6 months"
+   ],
+   "expected_numbers": [
+    4,
+    6
+   ]
+  },
+  {
+   "id": "t06",
+   "question": "How many days per week can employees work remotely?",
+   "category": "text",
+   "answerable": true,
+   "relevant": [
+    {
+     "doc": "employee_handbook.pdf",
+     "page": 4
+    }
+   ],
+   "reference_answer": "Up to 2 days per week after probation, with manager approval.",
+   "key_points": [
+    "2 days",
+    "manager approval"
+   ],
+   "expected_numbers": [
+    2
+   ]
+  },
+  {
+   "id": "t07",
+   "question": "Within how many days must expense claims be submitted?",
+   "category": "text",
+   "answerable": true,
+   "relevant": [
+    {
+     "doc": "expense_policy_2024.pdf",
+     "page": 1
+    }
+   ],
+   "reference_answer": "Within 30 days of the expense date.",
+   "key_points": [
+    "30 days"
+   ],
+   "expected_numbers": [
+    30
+   ]
+  },
+  {
+   "id": "t08",
+   "question": "What is the mileage rate for using a personal car?",
+   "category": "text",
+   "answerable": true,
+   "relevant": [
+    {
+     "doc": "expense_policy_2024.pdf",
+     "page": 3
+    }
+   ],
+   "reference_answer": "$0.45 per km plus tolls.",
+   "key_points": [
+    "0.45 per km"
+   ],
+   "expected_numbers": [
+    0.45
+   ]
+  },
+  {
+   "id": "t09",
+   "question": "When is the annual budget approved and by whom?",
+   "category": "text",
+   "answerable": true,
+   "relevant": [
+    {
+     "doc": "financial_procedures.pdf",
+     "page": 1
+    }
+   ],
+   "reference_answer": "By the Board in February.",
+   "key_points": [
+    "Board",
+    "February"
+   ],
+   "expected_numbers": []
+  },
+  {
+   "id": "t10",
+   "question": "How many quotations are needed for purchases above $10,000?",
+   "category": "text",
+   "answerable": true,
+   "relevant": [
+    {
+     "doc": "financial_procedures.pdf",
+     "page": 4
+    }
+   ],
+   "reference_answer": "Three written quotations.",
+   "key_points": [
+    "three quotations"
+   ],
+   "expected_numbers": []
+  },
+  {
+   "id": "t11",
+   "question": "What are the standard supplier payment terms?",
+   "category": "text",
+   "answerable": true,
+   "relevant": [
+    {
+     "doc": "financial_procedures.pdf",
+     "page": 4
+    }
+   ],
+   "reference_answer": "Net 45 days.",
+   "key_points": [
+    "net 45 days"
+   ],
+   "expected_numbers": [
+    45
+   ]
+  },
+  {
+   "id": "t12",
+   "question": "Which expenses are never reimbursable?",
+   "category": "text",
+   "answerable": true,
+   "relevant": [
+    {
+     "doc": "expense_policy_2024.pdf",
+     "page": 1
+    }
+   ],
+   "reference_answer": "Alcohol, personal entertainment, traffic fines and personal upgrades.",
+   "key_points": [
+    "alcohol",
+    "traffic fines",
+    "entertainment"
+   ],
+   "expected_numbers": []
+  },
+  {
+   "id": "t13",
+   "question": "How far in advance must flights be booked?",
+   "category": "text",
+   "answerable": true,
+   "relevant": [
+    {
+     "doc": "expense_policy_2024.pdf",
+     "page": 4
+    }
+   ],
+   "reference_answer": "At least 14 days before departure unless urgent.",
+   "key_points": [
+    "14 days"
+   ],
+   "expected_numbers": [
+    14
+   ]
+  },
+  {
+   "id": "t14",
+   "question": "What were operating expenses in FY2024?",
+   "category": "text",
+   "answerable": true,
+   "relevant": [
+    {
+     "doc": "financial_procedures.pdf",
+     "page": 2
+    }
+   ],
+   "reference_answer": "USD 48.5 million.",
+   "key_points": [
+    "48.5 million"
+   ],
+   "expected_numbers": [
+    48.5
+   ]
+  },
+  {
+   "id": "tb01",
+   "question": "What is the notice period for a Senior Manager (M2)?",
+   "category": "table",
+   "answerable": true,
+   "relevant": [
+    {
+     "doc": "employee_handbook.pdf",
+     "page": 3
+    }
+   ],
+   "reference_answer": "90 days.",
+   "key_points": [
+    "90 days"
+   ],
+   "expected_numbers": [
+    90
+   ]
+  },
+  {
+   "id": "tb02",
+   "question": "How long is the probation period for a G2 Senior Associate?",
+   "category": "table",
+   "answerable": true,
+   "relevant": [
+    {
+     "doc": "employee_handbook.pdf",
+     "page": 3
+    }
+   ],
+   "reference_answer": "6 months.",
+   "key_points": [
+    "6 months"
+   ],
+   "expected_numbers": [
+    6
+   ]
+  },
+  {
+   "id": "tb03",
+   "question": "What is the hotel cap per night in a Tier 2 city?",
+   "category": "table",
+   "answerable": true,
+   "relevant": [
+    {
+     "doc": "expense_policy_2024.pdf",
+     "page": 2
+    }
+   ],
+   "reference_answer": "USD 180 per night.",
+   "key_points": [
+    "180"
+   ],
+   "expected_numbers": [
+    180
+   ]
+  },
+  {
+   "id": "tb04",
+   "question": "What is the local transport allowance in London?",
+   "category": "table",
+   "answerable": true,
+   "relevant": [
+    {
+     "doc": "expense_policy_2024.pdf",
+     "page": 2
+    }
+   ],
+   "reference_answer": "London is Tier 1: USD 40 per day.",
+   "key_points": [
+    "40",
+    "Tier 1"
+   ],
+   "expected_numbers": [
+    40
+   ]
+  },
+  {
+   "id": "tb05",
+   "question": "Who must approve an expense claim of $3,200?",
+   "category": "table",
+   "answerable": true,
+   "relevant": [
+    {
+     "doc": "expense_policy_2024.pdf",
+     "page": 3
+    }
+   ],
+   "reference_answer": "The department head (501 to 5,000).",
+   "key_points": [
+    "department head"
+   ],
+   "expected_numbers": []
+  },
+  {
+   "id": "tb06",
+   "question": "What was Q3 revenue in FY2023?",
+   "category": "table",
+   "answerable": true,
+   "relevant": [
+    {
+     "doc": "financial_procedures.pdf",
+     "page": 2
+    }
+   ],
+   "reference_answer": "USD 13.8 million.",
+   "key_points": [
+    "13.8"
+   ],
+   "expected_numbers": [
+    13.8
+   ]
+  },
+  {
+   "id": "tb07",
+   "question": "What performance multiplier applies to a rating of 4?",
+   "category": "table",
+   "answerable": true,
+   "relevant": [
+    {
+     "doc": "employee_handbook.pdf",
+     "page": 5
+    }
+   ],
+   "reference_answer": "1.2 (Exceeds expectations).",
+   "key_points": [
+    "1.2"
+   ],
+   "expected_numbers": [
+    1.2
+   ]
+  },
+  {
+   "id": "tb08",
+   "question": "Which approver is needed for claims above 25,000 USD?",
+   "category": "table",
+   "answerable": true,
+   "relevant": [
+    {
+     "doc": "expense_policy_2024.pdf",
+     "page": 3
+    }
+   ],
+   "reference_answer": "The CFO and CEO.",
+   "key_points": [
+    "CFO",
+    "CEO"
+   ],
+   "expected_numbers": []
+  },
+  {
+   "id": "f01",
+   "question": "According to the chart, how much was spent on hotels in FY2024?",
+   "category": "figure",
+   "answerable": true,
+   "relevant": [
+    {
+     "doc": "expense_policy_2024.pdf",
+     "page": 4
+    }
+   ],
+   "reference_answer": "USD 310 thousand.",
+   "key_points": [
+    "310"
+   ],
+   "expected_numbers": [
+    310
+   ]
+  },
+  {
+   "id": "f02",
+   "question": "Which travel expense category was the largest in FY2024 and how much was it?",
+   "category": "figure",
+   "answerable": true,
+   "relevant": [
+    {
+     "doc": "expense_policy_2024.pdf",
+     "page": 4
+    }
+   ],
+   "reference_answer": "Airfare, USD 420 thousand.",
+   "key_points": [
+    "Airfare",
+    "420"
+   ],
+   "expected_numbers": [
+    420
+   ]
+  },
+  {
+   "id": "f03",
+   "question": "What was the Engineering headcount at the end of FY2024?",
+   "category": "figure",
+   "answerable": true,
+   "relevant": [
+    {
+     "doc": "financial_procedures.pdf",
+     "page": 3
+    }
+   ],
+   "reference_answer": "220 employees.",
+   "key_points": [
+    "220"
+   ],
+   "expected_numbers": [
+    220
+   ]
+  },
+  {
+   "id": "f04",
+   "question": "What is the step after procurement review in the purchase approval workflow?",
+   "category": "figure",
+   "answerable": true,
+   "relevant": [
+    {
+     "doc": "financial_procedures.pdf",
+     "page": 4
+    }
+   ],
+   "reference_answer": "Purchase order issued.",
+   "key_points": [
+    "purchase order issued"
+   ],
+   "expected_numbers": []
+  },
+  {
+   "id": "f05",
+   "question": "List the steps of the purchase approval workflow.",
+   "category": "figure",
+   "answerable": true,
+   "relevant": [
+    {
+     "doc": "financial_procedures.pdf",
+     "page": 4
+    }
+   ],
+   "reference_answer": "Request, manager approval, procurement review, PO issued, goods received, invoice paid.",
+   "key_points": [
+    "purchase request",
+    "manager approval",
+    "procurement review",
+    "goods received",
+    "invoice paid"
+   ],
+   "expected_numbers": []
+  },
+  {
+   "id": "fm01",
+   "question": "How is budget variance calculated?",
+   "category": "formula",
+   "answerable": true,
+   "relevant": [
+    {
+     "doc": "financial_procedures.pdf",
+     "page": 3
+    }
+   ],
+   "reference_answer": "(Actual - Budget) / Budget x 100.",
+   "key_points": [
+    "actual",
+    "budget",
+    "100"
+   ],
+   "expected_numbers": [
+    100
+   ]
+  },
+  {
+   "id": "fm02",
+   "question": "What is the formula for the annual bonus?",
+   "category": "formula",
+   "answerable": true,
+   "relevant": [
+    {
+     "doc": "employee_handbook.pdf",
+     "page": 5
+    }
+   ],
+   "reference_answer": "Base salary x target bonus % x performance multiplier.",
+   "key_points": [
+    "base salary",
+    "target bonus",
+    "multiplier"
+   ],
+   "expected_numbers": []
+  },
+  {
+   "id": "fm03",
+   "question": "How is mileage reimbursement calculated?",
+   "category": "formula",
+   "answerable": true,
+   "relevant": [
+    {
+     "doc": "expense_policy_2024.pdf",
+     "page": 3
+    }
+   ],
+   "reference_answer": "Distance (km) x rate per km + tolls.",
+   "key_points": [
+    "distance",
+    "rate",
+    "tolls"
+   ],
+   "expected_numbers": []
+  },
+  {
+   "id": "o01",
+   "question": "How often must passwords be changed?",
+   "category": "ocr",
+   "answerable": true,
+   "relevant": [
+    {
+     "doc": "it_security_memo_scanned.pdf",
+     "page": 1
+    }
+   ],
+   "reference_answer": "Every 90 days.",
+   "key_points": [
+    "90 days"
+   ],
+   "expected_numbers": [
+    90
+   ]
+  },
+  {
+   "id": "o02",
+   "question": "How long must financial records be retained?",
+   "category": "ocr",
+   "answerable": true,
+   "relevant": [
+    {
+     "doc": "it_security_memo_scanned.pdf",
+     "page": 2
+    }
+   ],
+   "reference_answer": "7 years.",
+   "key_points": [
+    "7 years"
+   ],
+   "expected_numbers": [
+    7
+   ]
+  },
+  {
+   "id": "o03",
+   "question": "Within how many hours must a lost laptop be reported, and to which extension?",
+   "category": "ocr",
+   "answerable": true,
+   "relevant": [
+    {
+     "doc": "it_security_memo_scanned.pdf",
+     "page": 1
+    }
+   ],
+   "reference_answer": "Within 24 hours, extension 4400.",
+   "key_points": [
+    "24 hours",
+    "4400"
+   ],
+   "expected_numbers": [
+    24,
+    4400
+   ]
+  },
+  {
+   "id": "o04",
+   "question": "How long is email retained?",
+   "category": "ocr",
+   "answerable": true,
+   "relevant": [
+    {
+     "doc": "it_security_memo_scanned.pdf",
+     "page": 2
+    }
+   ],
+   "reference_answer": "3 years.",
+   "key_points": [
+    "3 years"
+   ],
+   "expected_numbers": [
+    3
+   ]
+  },
+  {
+   "id": "m01",
+   "question": "What is the notice period for a Manager (M1), and how much notice applies during probation?",
+   "category": "multi_page",
+   "answerable": true,
+   "relevant": [
+    {
+     "doc": "employee_handbook.pdf",
+     "page": 3
+    }
+   ],
+   "reference_answer": "60 days; 15 days during probation.",
+   "key_points": [
+    "60 days",
+    "15 days"
+   ],
+   "expected_numbers": [
+    60,
+    15
+   ]
+  },
+  {
+   "id": "m02",
+   "question": "What is the annual leave entitlement and how many sick days do employees get?",
+   "category": "multi_page",
+   "answerable": true,
+   "relevant": [
+    {
+     "doc": "employee_handbook.pdf",
+     "page": 2
+    }
+   ],
+   "reference_answer": "24 days annual leave and 12 days sick leave.",
+   "key_points": [
+    "24 days",
+    "12 days"
+   ],
+   "expected_numbers": [
+    24,
+    12
+   ]
+  },
+  {
+   "id": "m03",
+   "question": "What is the hotel cap in Singapore and what meal allowance applies there?",
+   "category": "multi_page",
+   "answerable": true,
+   "relevant": [
+    {
+     "doc": "expense_policy_2024.pdf",
+     "page": 2
+    }
+   ],
+   "reference_answer": "USD 250 per night (Tier 1) and a $60 per day meal allowance.",
+   "key_points": [
+    "250",
+    "60"
+   ],
+   "expected_numbers": [
+    250,
+    60
+   ]
+  },
+  {
+   "id": "m04",
+   "question": "How often are passwords changed, and how many characters must they have? Also, is MFA required for remote access?",
+   "category": "multi_page",
+   "answerable": true,
+   "relevant": [
+    {
+     "doc": "it_security_memo_scanned.pdf",
+     "page": 1
+    }
+   ],
+   "reference_answer": "Every 90 days, at least 12 characters, and MFA is mandatory for remote access.",
+   "key_points": [
+    "90 days",
+    "12 characters",
+    "multi-factor"
+   ],
+   "expected_numbers": [
+    90,
+    12
+   ]
+  },
+  {
+   "id": "m05",
+   "question": "What target bonus applies to a manager, and what multiplier applies to a rating of 5?",
+   "category": "multi_page",
+   "answerable": true,
+   "relevant": [
+    {
+     "doc": "employee_handbook.pdf",
+     "page": 5
+    }
+   ],
+   "reference_answer": "15% target for M1 and above; multiplier 1.5.",
+   "key_points": [
+    "15%",
+    "1.5"
+   ],
+   "expected_numbers": [
+    15,
+    1.5
+   ]
+  },
+  {
+   "id": "m06",
+   "question": "Who approves a $12,000 claim and how many quotations are needed for a $12,000 purchase?",
+   "category": "multi_page",
+   "answerable": true,
+   "relevant": [
+    {
+     "doc": "expense_policy_2024.pdf",
+     "page": 3
+    },
+    {
+     "doc": "financial_procedures.pdf",
+     "page": 4
+    }
+   ],
+   "reference_answer": "Finance Director; three quotations.",
+   "key_points": [
+    "Finance Director",
+    "three quotations"
+   ],
+   "expected_numbers": []
+  },
+  {
+   "id": "c01",
+   "question": "What was total revenue in FY2024?",
+   "category": "calculation",
+   "answerable": true,
+   "relevant": [
+    {
+     "doc": "financial_procedures.pdf",
+     "page": 2
+    }
+   ],
+   "reference_answer": "14.1 + 15.3 + 16.0 + 17.6 = USD 63.0 million.",
+   "key_points": [
+    "63"
+   ],
+   "expected_numbers": [
+    63
+   ]
+  },
+  {
+   "id": "c02",
+   "question": "By what percentage did Q4 revenue grow from FY2023 to FY2024?",
+   "category": "calculation",
+   "answerable": true,
+   "relevant": [
+    {
+     "doc": "financial_procedures.pdf",
+     "page": 2
+    }
+   ],
+   "reference_answer": "(17.6 - 15.2) / 15.2 x 100 = 15.79%.",
+   "key_points": [
+    "15.79"
+   ],
+   "expected_numbers": [
+    15.79
+   ]
+  },
+  {
+   "id": "c03",
+   "question": "How much mileage reimbursement would an employee get for driving 120 km with $8 in tolls?",
+   "category": "calculation",
+   "answerable": true,
+   "relevant": [
+    {
+     "doc": "expense_policy_2024.pdf",
+     "page": 3
+    }
+   ],
+   "reference_answer": "120 x 0.45 + 8 = $62.",
+   "key_points": [
+    "62"
+   ],
+   "expected_numbers": [
+    62
+   ]
+  },
+  {
+   "id": "c04",
+   "question": "What would a 3-night hotel stay in a Tier 1 city cost at the maximum cap?",
+   "category": "calculation",
+   "answerable": true,
+   "relevant": [
+    {
+     "doc": "expense_policy_2024.pdf",
+     "page": 2
+    }
+   ],
+   "reference_answer": "3 x 250 = USD 750.",
+   "key_points": [
+    "750"
+   ],
+   "expected_numbers": [
+    750
+   ]
+  },
+  {
+   "id": "c05",
+   "question": "What is the bonus for an M1 manager with a base salary of $80,000 and a rating of 4?",
+   "category": "calculation",
+   "answerable": true,
+   "relevant": [
+    {
+     "doc": "employee_handbook.pdf",
+     "page": 5
+    }
+   ],
+   "reference_answer": "80,000 x 15% x 1.2 = $14,400.",
+   "key_points": [
+    "14,400"
+   ],
+   "expected_numbers": [
+    14400
+   ]
+  },
+  {
+   "id": "c06",
+   "question": "What was the difference between FY2024 total revenue and operating expenses?",
+   "category": "calculation",
+   "answerable": true,
+   "relevant": [
+    {
+     "doc": "financial_procedures.pdf",
+     "page": 2
+    }
+   ],
+   "reference_answer": "63.0 - 48.5 = USD 14.5 million.",
+   "key_points": [
+    "14.5"
+   ],
+   "expected_numbers": [
+    14.5
+   ]
+  },
+  {
+   "id": "cf01",
+   "question": "What is the daily meal allowance for business travel?",
+   "category": "conflict",
+   "answerable": true,
+   "relevant": [
+    {
+     "doc": "employee_handbook.pdf",
+     "page": 4
+    },
+    {
+     "doc": "expense_policy_2024.pdf",
+     "page": 2
+    }
+   ],
+   "reference_answer": "The 2022 handbook says $50/day, the 2024 expense policy says $60/day and supersedes the handbook.",
+   "key_points": [
+    "50",
+    "60"
+   ],
+   "expected_numbers": [
+    50,
+    60
+   ]
+  },
+  {
+   "id": "cf02",
+   "question": "Above what amount are receipts required for expenses?",
+   "category": "conflict",
+   "answerable": true,
+   "relevant": [
+    {
+     "doc": "employee_handbook.pdf",
+     "page": 4
+    },
+    {
+     "doc": "expense_policy_2024.pdf",
+     "page": 1
+    }
+   ],
+   "reference_answer": "Handbook: above $20; 2024 expense policy: above $25 (the policy supersedes the handbook).",
+   "key_points": [
+    "20",
+    "25"
+   ],
+   "expected_numbers": [
+    20,
+    25
+   ]
+  },
+  {
+   "id": "u01",
+   "question": "What is the company's stock option vesting schedule?",
+   "category": "unanswerable",
+   "answerable": false,
+   "relevant": [],
+   "reference_answer": "Not in the documents.",
+   "key_points": [],
+   "expected_numbers": []
+  },
+  {
+   "id": "u02",
+   "question": "How much dental insurance coverage do employees receive?",
+   "category": "unanswerable",
+   "answerable": false,
+   "relevant": [],
+   "reference_answer": "Not in the documents.",
+   "key_points": [],
+   "expected_numbers": []
+  },
+  {
+   "id": "u03",
+   "question": "Who is the CEO of Northwind Analytics?",
+   "category": "unanswerable",
+   "answerable": false,
+   "relevant": [],
+   "reference_answer": "Not in the documents.",
+   "key_points": [],
+   "expected_numbers": []
+  },
+  {
+   "id": "u04",
+   "question": "What was the revenue in FY2021?",
+   "category": "unanswerable",
+   "answerable": false,
+   "relevant": [],
+   "reference_answer": "Not in the documents.",
+   "key_points": [],
+   "expected_numbers": []
+  },
+  {
+   "id": "u05",
+   "question": "What is the per diem rate for Tokyo in Japanese yen?",
+   "category": "unanswerable",
+   "answerable": false,
+   "relevant": [],
+   "reference_answer": "Not in the documents.",
+   "key_points": [],
+   "expected_numbers": []
+  },
+  {
+   "id": "u06",
+   "question": "How many vacation days do contractors receive?",
+   "category": "unanswerable",
+   "answerable": false,
+   "relevant": [],
+   "reference_answer": "Not in the documents.",
+   "key_points": [],
+   "expected_numbers": []
+  },
+  {
+   "id": "u07",
+   "question": "What is the policy for bringing pets to the office?",
+   "category": "unanswerable",
+   "answerable": false,
+   "relevant": [],
+   "reference_answer": "Not in the documents.",
+   "key_points": [],
+   "expected_numbers": []
+  }
+ ]
+}

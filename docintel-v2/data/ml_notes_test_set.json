@@ -1,0 +1,1049 @@
+{
+ "description": "Hand-written test set for ml_notes.pdf: 60 questions (48 answerable, 12 the notes cannot answer). Evidence is a phrase copied from the PDF ('contains'), so labels don't depend on chunk size.",
+ "questions": [
+  {
+   "id": "t01",
+   "question": "What are the design choices when designing a learning system?",
+   "category": "list",
+   "answerable": true,
+   "relevant": [
+    {
+     "doc": "ml_notes.pdf",
+     "contains": "The design choices will be to decide the following key components"
+    }
+   ],
+   "reference_answer": "Type of training experience, choosing the target function, its representation, an approximation algorithm, and the final design.",
+   "key_points": [
+    "type of training experience",
+    "target function",
+    "representation",
+    "approximation algorithm"
+   ],
+   "expected_numbers": []
+  },
+  {
+   "id": "t02",
+   "question": "What are the advantages of an artificial neural network?",
+   "category": "explanation",
+   "answerable": true,
+   "relevant": [
+    {
+     "doc": "ml_notes.pdf",
+     "contains": "Advantages of Artificial Neural Network"
+    }
+   ],
+   "reference_answer": "Parallel processing, data stored across the network, works with incomplete knowledge, memory distribution, fault tolerance.",
+   "key_points": [
+    "parallel processing",
+    "incomplete knowledge",
+    "fault tolerance"
+   ],
+   "expected_numbers": []
+  },
+  {
+   "id": "t03",
+   "question": "What is estimation bias?",
+   "category": "definition",
+   "answerable": true,
+   "relevant": [
+    {
+     "doc": "ml_notes.pdf",
+     "contains": "Estimation bias: is the difference between the expected value of the estimator"
+    }
+   ],
+   "reference_answer": "The difference between the expected value of an estimator and the true value of the parameter.",
+   "key_points": [
+    "expected value",
+    "true value"
+   ],
+   "expected_numbers": []
+  },
+  {
+   "id": "t04",
+   "question": "wat is decesion tree",
+   "category": "typo",
+   "answerable": true,
+   "relevant": [
+    {
+     "doc": "ml_notes.pdf",
+     "contains": "Decision Trees are a type of Supervised Machine Learning"
+    }
+   ],
+   "reference_answer": "A supervised model where data is repeatedly split on a parameter; decision nodes split, leaves are the outcomes.",
+   "key_points": [
+    "supervised",
+    "split",
+    "leaves"
+   ],
+   "expected_numbers": []
+  },
+  {
+   "id": "t05",
+   "question": "explain svm simply",
+   "category": "typo",
+   "answerable": true,
+   "relevant": [
+    {
+     "doc": "ml_notes.pdf",
+     "contains": "Support Vector Machine or SVM is one of the most popular Supervised Learning algorithms"
+    }
+   ],
+   "reference_answer": "SVM finds the best decision boundary (hyperplane) with maximum margin, defined by the closest points (support vectors).",
+   "key_points": [
+    "hyperplane",
+    "support vectors",
+    "margin"
+   ],
+   "expected_numbers": []
+  },
+  {
+   "id": "t06",
+   "question": "Who is Charles Darwin?",
+   "category": "unanswerable",
+   "answerable": false,
+   "relevant": [],
+   "reference_answer": "Not in the document.",
+   "key_points": [],
+   "expected_numbers": []
+  },
+  {
+   "id": "t07",
+   "question": "What is the capital of France?",
+   "category": "unanswerable",
+   "answerable": false,
+   "relevant": [],
+   "reference_answer": "Not in the document.",
+   "key_points": [],
+   "expected_numbers": []
+  },
+  {
+   "id": "t08",
+   "question": "Who won the 2022 World Cup?",
+   "category": "unanswerable",
+   "answerable": false,
+   "relevant": [],
+   "reference_answer": "Not in the document.",
+   "key_points": [],
+   "expected_numbers": []
+  },
+  {
+   "id": "t09",
+   "question": "How do I cook biryani?",
+   "category": "unanswerable",
+   "answerable": false,
+   "relevant": [],
+   "reference_answer": "Not in the document.",
+   "key_points": [],
+   "expected_numbers": []
+  },
+  {
+   "id": "t10",
+   "question": "What is the price of Bitcoin?",
+   "category": "unanswerable",
+   "answerable": false,
+   "relevant": [],
+   "reference_answer": "Not in the document.",
+   "key_points": [],
+   "expected_numbers": []
+  },
+  {
+   "id": "t11",
+   "question": "What is on page 56?",
+   "category": "page",
+   "answerable": true,
+   "relevant": [
+    {
+     "doc": "ml_notes.pdf",
+     "page": 56
+    }
+   ],
+   "reference_answer": "Whatever PDF page 56 contains (answered from that page).",
+   "key_points": [],
+   "expected_numbers": []
+  },
+  {
+   "id": "t12",
+   "question": "Explain the diagram of a neural network",
+   "category": "diagram",
+   "answerable": true,
+   "relevant": [
+    {
+     "doc": "ml_notes.pdf",
+     "contains": "The architecture of an artificial neural network"
+    }
+   ],
+   "reference_answer": "Input layer takes inputs, hidden layers compute features, output layer gives the result; weighted sum plus bias, activation function.",
+   "key_points": [
+    "input layer",
+    "hidden layer",
+    "output layer"
+   ],
+   "expected_numbers": []
+  },
+  {
+   "id": "t13",
+   "question": "What are the types of machine learning?",
+   "category": "list",
+   "answerable": true,
+   "relevant": [
+    {
+     "doc": "ml_notes.pdf",
+     "contains": "machine learning algorithms can be classified into three types"
+    }
+   ],
+   "reference_answer": "Supervised, unsupervised and reinforcement learning.",
+   "key_points": [
+    "supervised",
+    "unsupervised",
+    "reinforcement"
+   ],
+   "expected_numbers": []
+  },
+  {
+   "id": "t14",
+   "question": "What are the advantages of a random forest?",
+   "category": "explanation",
+   "answerable": true,
+   "relevant": [
+    {
+     "doc": "ml_notes.pdf",
+     "contains": "Another benefit of this is that there is no need to prune the trees"
+    }
+   ],
+   "reference_answer": "Reduces variance without adding bias, no pruning, embarrassingly parallel, built-in test error from out-of-bootstrap samples.",
+   "key_points": [
+    "variance",
+    "parallel",
+    "prune"
+   ],
+   "expected_numbers": []
+  },
+  {
+   "id": "t15",
+   "question": "What are the steps in the k-means algorithm?",
+   "category": "list",
+   "answerable": true,
+   "relevant": [
+    {
+     "doc": "ml_notes.pdf",
+     "contains": "First of all, we have to initialize the value of the centroids"
+    }
+   ],
+   "reference_answer": "Choose k initial centroids, compute distances, assign each point to the closest centroid, recompute centroids as means, repeat until they stop moving.",
+   "key_points": [
+    "centroids",
+    "distance",
+    "assign",
+    "mean"
+   ],
+   "expected_numbers": []
+  },
+  {
+   "id": "t16",
+   "question": "How does a genetic algorithm choose the next generation?",
+   "category": "explanation",
+   "answerable": true,
+   "relevant": [
+    {
+     "doc": "ml_notes.pdf",
+     "contains": "This method is sometimes called fitness proportionate selection"
+    }
+   ],
+   "reference_answer": "Hypotheses are selected with probability proportional to fitness (roulette wheel), then crossover and mutation create offspring.",
+   "key_points": [
+    "fitness",
+    "crossover",
+    "mutation"
+   ],
+   "expected_numbers": []
+  },
+  {
+   "id": "t17",
+   "question": "Why doesn't a random forest need its trees to be pruned?",
+   "category": "explanation",
+   "answerable": true,
+   "relevant": [
+    {
+     "doc": "ml_notes.pdf",
+     "contains": "Another benefit of this is that there is no need to prune the trees"
+    }
+   ],
+   "reference_answer": "The randomness from bootstrap samples and random feature subsets reduces variance without affecting bias, so pruning is not needed.",
+   "key_points": [
+    "variance",
+    "randomness"
+   ],
+   "expected_numbers": []
+  },
+  {
+   "id": "t18",
+   "question": "How does k-means decide which cluster each point belongs to?",
+   "category": "explanation",
+   "answerable": true,
+   "relevant": [
+    {
+     "doc": "ml_notes.pdf",
+     "contains": "we will assign each object to the cluster it is closer to"
+    }
+   ],
+   "reference_answer": "Each point is assigned to the nearest centroid by Euclidean distance; centroids are then recomputed as cluster means.",
+   "key_points": [
+    "centroid",
+    "distance"
+   ],
+   "expected_numbers": []
+  },
+  {
+   "id": "t19",
+   "question": "What is the difference between supervised and unsupervised learning?",
+   "category": "comparison",
+   "answerable": true,
+   "relevant": [
+    {
+     "doc": "ml_notes.pdf",
+     "contains": "Supervised learning algorithms are trained using labeled data"
+    }
+   ],
+   "reference_answer": "Supervised uses labeled data and predicts outputs; unsupervised uses unlabeled data and finds hidden patterns.",
+   "key_points": [
+    "labeled",
+    "unlabeled",
+    "output"
+   ],
+   "expected_numbers": []
+  },
+  {
+   "id": "t20",
+   "question": "What is the difference between linear regression and logistic regression?",
+   "category": "comparison",
+   "answerable": true,
+   "relevant": [
+    {
+     "doc": "ml_notes.pdf",
+     "contains": "Linear regression is a statistical regression method which is used for predictive analysis"
+    },
+    {
+     "doc": "ml_notes.pdf",
+     "contains": "Logistic regression is a type of regression, but it is different from the linear regression"
+    }
+   ],
+   "reference_answer": "Linear regression predicts continuous values; logistic regression is for classification with a sigmoid output between 0 and 1.",
+   "key_points": [
+    "continuous",
+    "classification",
+    "sigmoid"
+   ],
+   "expected_numbers": []
+  },
+  {
+   "id": "t21",
+   "question": "What is overfitting?",
+   "category": "definition",
+   "answerable": true,
+   "relevant": [
+    {
+     "doc": "ml_notes.pdf",
+     "contains": "If our algorithm works well with the training dataset but not well"
+    }
+   ],
+   "reference_answer": "When a model works well on training data but not on test data (a tree that fits noise).",
+   "key_points": [
+    "training",
+    "test"
+   ],
+   "expected_numbers": []
+  },
+  {
+   "id": "t22",
+   "question": "What is a decision tree?",
+   "category": "definition",
+   "answerable": true,
+   "relevant": [
+    {
+     "doc": "ml_notes.pdf",
+     "contains": "Decision Trees are a type of Supervised Machine Learning"
+    }
+   ],
+   "reference_answer": "A supervised model where data is repeatedly split on a parameter; decision nodes split, leaves are the outcomes.",
+   "key_points": [
+    "supervised",
+    "split",
+    "leaves"
+   ],
+   "expected_numbers": []
+  },
+  {
+   "id": "t23",
+   "question": "What is k-means clustering?",
+   "category": "definition",
+   "answerable": true,
+   "relevant": [
+    {
+     "doc": "ml_notes.pdf",
+     "contains": "One of the most used clustering algorithm is k-means"
+    }
+   ],
+   "reference_answer": "A clustering algorithm that groups data into k clusters by similarity, using centroids.",
+   "key_points": [
+    "clusters",
+    "similarities"
+   ],
+   "expected_numbers": []
+  },
+  {
+   "id": "t24",
+   "question": "Are Naive Bayes and decision trees the same?",
+   "category": "comparison",
+   "answerable": true,
+   "relevant": [
+    {
+     "doc": "ml_notes.pdf",
+     "contains": "Naïve Bayes is an example of a probabilistic classifier"
+    }
+   ],
+   "reference_answer": "No: Naive Bayes is a probabilistic model based on conditional probability; a decision tree is a logical model.",
+   "key_points": [
+    "probabilistic",
+    "logical"
+   ],
+   "expected_numbers": []
+  },
+  {
+   "id": "t25",
+   "question": "Is the world ending in 2026?",
+   "category": "unanswerable",
+   "answerable": false,
+   "relevant": [],
+   "reference_answer": "Not in the document.",
+   "key_points": [],
+   "expected_numbers": []
+  },
+  {
+   "id": "t26",
+   "question": "Is deep learning necessary?",
+   "category": "unanswerable",
+   "answerable": false,
+   "relevant": [],
+   "reference_answer": "The notes do not discuss deep learning.",
+   "key_points": [],
+   "expected_numbers": []
+  },
+  {
+   "id": "t27",
+   "question": "What is the difference between a perceptron and a multilayer perceptron? Why can't a single perceptron solve every classification problem?",
+   "category": "comparison",
+   "answerable": true,
+   "relevant": [
+    {
+     "doc": "ml_notes.pdf",
+     "contains": "Those that can be separated are called linearly separable sets of"
+    },
+    {
+     "doc": "ml_notes.pdf",
+     "contains": "Multi-layer Perceptron (MLP) is a supervised learning algorithm"
+    }
+   ],
+   "reference_answer": "A perceptron is one hyperplane, so it only separates linearly separable data; an MLP adds hidden non-linear layers.",
+   "key_points": [
+    "linearly separable",
+    "hidden",
+    "non-linear"
+   ],
+   "expected_numbers": []
+  },
+  {
+   "id": "t28",
+   "question": "How does the kernel trick work in SVM, and how does it help with non-linear data?",
+   "category": "explanation",
+   "answerable": true,
+   "relevant": [
+    {
+     "doc": "ml_notes.pdf",
+     "contains": "input space and transforms it into a higher dimensional space"
+    }
+   ],
+   "reference_answer": "A kernel maps a low-dimensional input space into a higher-dimensional one where the data becomes separable (e.g. z = x^2 + y^2).",
+   "key_points": [
+    "higher dimensional",
+    "separable",
+    "dimension"
+   ],
+   "expected_numbers": []
+  },
+  {
+   "id": "t29",
+   "question": "Are KNN and K-means the same thing?",
+   "category": "comparison",
+   "answerable": true,
+   "relevant": [
+    {
+     "doc": "ml_notes.pdf",
+     "contains": "identify the k nearest neighbours to the test point"
+    },
+    {
+     "doc": "ml_notes.pdf",
+     "contains": "One of the most used clustering algorithm is k-means"
+    }
+   ],
+   "reference_answer": "No: KNN classifies a point by the majority class of its k nearest neighbours; k-means groups unlabeled data into k clusters.",
+   "key_points": [
+    "classification",
+    "clusters",
+    "neighbours"
+   ],
+   "expected_numbers": []
+  },
+  {
+   "id": "t30",
+   "question": "Why does K-means use centroids while K-modes uses modes, and when should each be used?",
+   "category": "comparison",
+   "answerable": true,
+   "relevant": [
+    {
+     "doc": "ml_notes.pdf",
+     "contains": "k-modes is an extension of k-means"
+    }
+   ],
+   "reference_answer": "K-means needs numerical data (means, Euclidean distances); k-modes handles categorical data using dissimilarities and modes.",
+   "key_points": [
+    "categorical",
+    "dissimilarities",
+    "numerical"
+   ],
+   "expected_numbers": []
+  },
+  {
+   "id": "t31",
+   "question": "Explain the difference between bagging and boosting using Random Forest and AdaBoost as examples.",
+   "category": "comparison",
+   "answerable": true,
+   "relevant": [
+    {
+     "doc": "ml_notes.pdf",
+     "contains": "bagging is a variance reducing algorithm"
+    },
+    {
+     "doc": "ml_notes.pdf",
+     "contains": "In boosting, we actively try to generate complementary base-learners"
+    }
+   ],
+   "reference_answer": "Bagging trains models on bootstrap samples and votes (random forest); boosting trains each learner on the previous ones' mistakes (AdaBoost re-weights instances).",
+   "key_points": [
+    "bootstrap",
+    "majority vote",
+    "mistakes",
+    "weak"
+   ],
+   "expected_numbers": []
+  },
+  {
+   "id": "t32",
+   "question": "What is the EM algorithm in Gaussian Mixture Models? Walk me through the expectation and maximization steps.",
+   "category": "explanation",
+   "answerable": true,
+   "relevant": [
+    {
+     "doc": "ml_notes.pdf",
+     "contains": "Computing the value of this expectation is known as the E-step"
+    }
+   ],
+   "reference_answer": "Add latent variables, E-step computes their expectation, M-step maximises over model parameters, repeat until convergence.",
+   "key_points": [
+    "latent",
+    "E-step",
+    "M-step",
+    "converge"
+   ],
+   "expected_numbers": []
+  },
+  {
+   "id": "t33",
+   "question": "Explain Q-learning with an example. How does an agent decide which action to take?",
+   "category": "explanation",
+   "answerable": true,
+   "relevant": [
+    {
+     "doc": "ml_notes.pdf",
+     "contains": "choose the action that maximizes Q(s, a)"
+    }
+   ],
+   "reference_answer": "The agent learns Q(s, a) (immediate reward plus discounted value) and picks the action with the highest Q; grid-world example.",
+   "key_points": [
+    "reward",
+    "maximizes",
+    "discount"
+   ],
+   "expected_numbers": []
+  },
+  {
+   "id": "t34",
+   "question": "Explain Euclidean and Manhattan distance, with a small worked example.",
+   "category": "numerical",
+   "answerable": true,
+   "relevant": [
+    {
+     "doc": "ml_notes.pdf",
+     "contains": "It is often known as the city-block or Manhattan distance"
+    }
+   ],
+   "reference_answer": "Euclidean is the straight-line distance; Manhattan (city-block) adds the north-south and east-west distances.",
+   "key_points": [
+    "city-block",
+    "straight"
+   ],
+   "expected_numbers": []
+  },
+  {
+   "id": "t35",
+   "question": "In the hypothesis evaluation section, what are sample error and true error?",
+   "category": "explanation",
+   "answerable": true,
+   "relevant": [
+    {
+     "doc": "ml_notes.pdf",
+     "contains": "The sample error of a hypothesis with respect to some sample S"
+    },
+    {
+     "doc": "ml_notes.pdf",
+     "contains": "The true error of a hypothesis is the probability that it will misclassify"
+    }
+   ],
+   "reference_answer": "Sample error is the fraction of a sample S misclassified; true error is the probability of misclassifying a random instance from D.",
+   "key_points": [
+    "fraction",
+    "misclassifies",
+    "probability"
+   ],
+   "expected_numbers": []
+  },
+  {
+   "id": "t36",
+   "question": "I have 40 test examples and the model makes 12 mistakes. What is the sample error and the approximate 95% confidence interval?",
+   "category": "numerical",
+   "answerable": true,
+   "relevant": [
+    {
+     "doc": "ml_notes.pdf",
+     "contains": "contains n = 40 examples and that hypothesis h commits r = 12 errors"
+    }
+   ],
+   "reference_answer": "Sample error 12/40 = 0.30; 95% interval 0.30 ± 1.96 × 0.07 = 0.30 ± 0.14.",
+   "key_points": [],
+   "expected_numbers": [
+    0.3,
+    0.14
+   ]
+  },
+  {
+   "id": "t37",
+   "question": "What is the difference between bias and variance, and how does model complexity affect them?",
+   "category": "comparison",
+   "answerable": true,
+   "relevant": [
+    {
+     "doc": "ml_notes.pdf",
+     "contains": "As k increases, the variance decreases, but at the cost of"
+    }
+   ],
+   "reference_answer": "Flexible models (small k) have high variance; simpler models (large k, linear models) have lower variance but more bias.",
+   "key_points": [
+    "variance",
+    "bias",
+    "flexibility"
+   ],
+   "expected_numbers": []
+  },
+  {
+   "id": "t38",
+   "question": "Explain genetic algorithms from start to finish: selection, crossover, mutation and fitness.",
+   "category": "explanation",
+   "answerable": true,
+   "relevant": [
+    {
+     "doc": "ml_notes.pdf",
+     "contains": "The algorithm operates by iteratively updating a pool of hypotheses"
+    }
+   ],
+   "reference_answer": "A population is evaluated by fitness, fit hypotheses are selected probabilistically, crossover and mutation create offspring, repeat until fitness threshold.",
+   "key_points": [
+    "population",
+    "fitness",
+    "crossover",
+    "mutation"
+   ],
+   "expected_numbers": []
+  },
+  {
+   "id": "t39",
+   "question": "In the Play Golf data, how many days were recorded and what are the features?",
+   "category": "table",
+   "answerable": true,
+   "relevant": [
+    {
+     "doc": "ml_notes.pdf",
+     "contains": "course of 14 days where the features are Outlook"
+    }
+   ],
+   "reference_answer": "14 days; features Outlook, Temperature, Humidity, Wind; outcome Play Golf.",
+   "key_points": [
+    "outlook",
+    "temperature",
+    "humidity",
+    "wind"
+   ],
+   "expected_numbers": [
+    14
+   ]
+  },
+  {
+   "id": "t40",
+   "question": "In the k-means example, what are the new centroids after the first iteration?",
+   "category": "numerical",
+   "answerable": true,
+   "relevant": [
+    {
+     "doc": "ml_notes.pdf",
+     "contains": "Let’s iterate, which means to redefine the centroids"
+    }
+   ],
+   "reference_answer": "c'1 = (154, 54.3) and c'2 = (110.5, 29).",
+   "key_points": [],
+   "expected_numbers": [
+    154,
+    54.3,
+    110.5,
+    29
+   ]
+  },
+  {
+   "id": "t41",
+   "question": "In the grid-world example with discount factor 0.9, what is the discounted future reward from the bottom centre state?",
+   "category": "numerical",
+   "answerable": true,
+   "relevant": [
+    {
+     "doc": "ml_notes.pdf",
+     "contains": "The discounted future reward from the bottom centre state is"
+    }
+   ],
+   "reference_answer": "0 + 0.9 × 100 + ... = 90.",
+   "key_points": [],
+   "expected_numbers": [
+    90
+   ]
+  },
+  {
+   "id": "t42",
+   "question": "For n = 40 and r = 12, what is the 68% confidence interval for the true error?",
+   "category": "numerical",
+   "answerable": true,
+   "relevant": [
+    {
+     "doc": "ml_notes.pdf",
+     "contains": "With the 68% confidence interval estimate"
+    }
+   ],
+   "reference_answer": "0.30 ± (1.00 × 0.07) = 0.30 ± 0.07.",
+   "key_points": [],
+   "expected_numbers": [
+    0.3,
+    0.07
+   ]
+  },
+  {
+   "id": "t43",
+   "question": "What does ID3 stand for?",
+   "category": "definition",
+   "answerable": true,
+   "relevant": [
+    {
+     "doc": "ml_notes.pdf",
+     "contains": "ID3 Stands for Iterative"
+    }
+   ],
+   "reference_answer": "Iterative Dichotomiser 3.",
+   "key_points": [
+    "iterative",
+    "dichotomiser"
+   ],
+   "expected_numbers": [
+    3
+   ]
+  },
+  {
+   "id": "t44",
+   "question": "What is PAC learning and who proposed it?",
+   "category": "definition",
+   "answerable": true,
+   "relevant": [
+    {
+     "doc": "ml_notes.pdf",
+     "contains": "probably approximately correct learning (PAC learning) is a framework"
+    }
+   ],
+   "reference_answer": "A framework for mathematical analysis of learning algorithms: with high probability the hypothesis has low error. Proposed by Leslie Valiant in 1984.",
+   "key_points": [
+    "probably",
+    "approximately correct",
+    "valiant"
+   ],
+   "expected_numbers": [
+    1984
+   ]
+  },
+  {
+   "id": "t45",
+   "question": "What is the VC dimension?",
+   "category": "definition",
+   "answerable": true,
+   "relevant": [
+    {
+     "doc": "ml_notes.pdf",
+     "contains": "is a measure of the complexity (or, capacity"
+    }
+   ],
+   "reference_answer": "A measure of the capacity/complexity of a hypothesis space H, defined via shattering.",
+   "key_points": [
+    "complexity",
+    "capacity",
+    "shattering"
+   ],
+   "expected_numbers": []
+  },
+  {
+   "id": "t46",
+   "question": "what is entorpy in desicion trees",
+   "category": "typo",
+   "answerable": true,
+   "relevant": [
+    {
+     "doc": "ml_notes.pdf",
+     "contains": "also called as Shannon Entropy is denoted by H(S)"
+    }
+   ],
+   "reference_answer": "Entropy H(S) measures the uncertainty or randomness in the data; used by ID3 to choose splits.",
+   "key_points": [
+    "uncertainty",
+    "randomness"
+   ],
+   "expected_numbers": []
+  },
+  {
+   "id": "t47",
+   "question": "explain baldwin efect",
+   "category": "typo",
+   "answerable": true,
+   "relevant": [
+    {
+     "doc": "ml_notes.pdf",
+     "contains": "One such mechanism is called the Baldwin effect"
+    }
+   ],
+   "reference_answer": "Individual learning can alter the course of evolution: species in changing environments favour individuals that can learn.",
+   "key_points": [
+    "learn",
+    "evolution",
+    "fitness"
+   ],
+   "expected_numbers": []
+  },
+  {
+   "id": "t48",
+   "question": "What are the three elements of any learning system?",
+   "category": "list",
+   "answerable": true,
+   "relevant": [
+    {
+     "doc": "ml_notes.pdf",
+     "contains": "we must be knowing the three elements"
+    }
+   ],
+   "reference_answer": "Task T, performance measure P, training experience E.",
+   "key_points": [
+    "task",
+    "performance measure",
+    "training experience"
+   ],
+   "expected_numbers": []
+  },
+  {
+   "id": "t49",
+   "question": "What is a version space?",
+   "category": "definition",
+   "answerable": true,
+   "relevant": [
+    {
+     "doc": "ml_notes.pdf",
+     "contains": "The version space is the set of all"
+    }
+   ],
+   "reference_answer": "The set of all complete and consistent concepts (hypotheses consistent with the training examples).",
+   "key_points": [
+    "complete",
+    "consistent"
+   ],
+   "expected_numbers": []
+  },
+  {
+   "id": "t50",
+   "question": "What are the disadvantages of a multilayer perceptron?",
+   "category": "explanation",
+   "answerable": true,
+   "relevant": [
+    {
+     "doc": "ml_notes.pdf",
+     "contains": "The disadvantages of Multi-layer Perceptron (MLP) include"
+    }
+   ],
+   "reference_answer": "Non-convex loss with several local minima, many hyperparameters to tune, sensitive to feature scaling.",
+   "key_points": [
+    "non-convex",
+    "hyperparameters",
+    "feature scaling"
+   ],
+   "expected_numbers": []
+  },
+  {
+   "id": "t51",
+   "question": "What is the difference between Lamarckian evolution and the Baldwin effect?",
+   "category": "comparison",
+   "answerable": true,
+   "relevant": [
+    {
+     "doc": "ml_notes.pdf",
+     "contains": "Although Lamarckian evolution is not an accepted model of biological evolution"
+    }
+   ],
+   "reference_answer": "Lamarck: lifetime experience directly changes offspring genes (rejected biologically). Baldwin effect: the ability to learn shapes evolution indirectly.",
+   "key_points": [
+    "offspring",
+    "genetic",
+    "learn"
+   ],
+   "expected_numbers": []
+  },
+  {
+   "id": "t52",
+   "question": "On average, what percentage of the data does a random forest's bootstrap sample leave out?",
+   "category": "numerical",
+   "answerable": true,
+   "relevant": [
+    {
+     "doc": "ml_notes.pdf",
+     "contains": "the bootstrap sample will miss out about 35% of"
+    }
+   ],
+   "reference_answer": "About 35%; these out-of-bootstrap examples give a test error estimate without cross-validation.",
+   "key_points": [
+    "out-of-bootstrap"
+   ],
+   "expected_numbers": [
+    35
+   ]
+  },
+  {
+   "id": "t53",
+   "question": "What are the types of SVM?",
+   "category": "list",
+   "answerable": true,
+   "relevant": [
+    {
+     "doc": "ml_notes.pdf",
+     "contains": "SVM can be of two types"
+    }
+   ],
+   "reference_answer": "Linear SVM for linearly separable data and non-linear SVM for data a straight line cannot separate.",
+   "key_points": [
+    "linear",
+    "non-linear"
+   ],
+   "expected_numbers": []
+  },
+  {
+   "id": "t54",
+   "question": "what is reinforcment lerning",
+   "category": "typo",
+   "answerable": true,
+   "relevant": [
+    {
+     "doc": "ml_notes.pdf",
+     "contains": "Reinforcement learning is the problem of getting an agent to act"
+    }
+   ],
+   "reference_answer": "An agent learns which actions maximise its reward by trying them; it is told when it is wrong but not how to fix it.",
+   "key_points": [
+    "agent",
+    "reward"
+   ],
+   "expected_numbers": []
+  },
+  {
+   "id": "t55",
+   "question": "Explain the figure showing a random forest with majority voting",
+   "category": "diagram",
+   "answerable": true,
+   "relevant": [
+    {
+     "doc": "ml_notes.pdf",
+     "contains": "Example of random forest with majority voting"
+    }
+   ],
+   "reference_answer": "Many decision trees each vote on a class and the forest outputs the majority vote (mean for regression).",
+   "key_points": [
+    "trees",
+    "majority vote"
+   ],
+   "expected_numbers": []
+  },
+  {
+   "id": "t56",
+   "question": "Who invented the perceptron?",
+   "category": "unanswerable",
+   "answerable": false,
+   "relevant": [],
+   "reference_answer": "The notes explain the perceptron but never say who invented it.",
+   "key_points": [],
+   "expected_numbers": []
+  },
+  {
+   "id": "t57",
+   "question": "What is a transformer model in deep learning?",
+   "category": "unanswerable",
+   "answerable": false,
+   "relevant": [],
+   "reference_answer": "Near-topic but not covered by the notes.",
+   "key_points": [],
+   "expected_numbers": []
+  },
+  {
+   "id": "t58",
+   "question": "What is the weather in Hyderabad today?",
+   "category": "unanswerable",
+   "answerable": false,
+   "relevant": [],
+   "reference_answer": "Hyderabad appears in the notes (college address) but the weather does not.",
+   "key_points": [],
+   "expected_numbers": []
+  },
+  {
+   "id": "t59",
+   "question": "Who is the principal of Malla Reddy College?",
+   "category": "unanswerable",
+   "answerable": false,
+   "relevant": [],
+   "reference_answer": "The college is named on the cover, its principal is not.",
+   "key_points": [],
+   "expected_numbers": []
+  },
+  {
+   "id": "t60",
+   "question": "How much does the Tom Mitchell textbook cost?",
+   "category": "unanswerable",
+   "answerable": false,
+   "relevant": [],
+   "reference_answer": "The textbook is listed, its price is not.",
+   "key_points": [],
+   "expected_numbers": []
+  }
+ ]
+}

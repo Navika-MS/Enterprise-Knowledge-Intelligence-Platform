@@ -1,0 +1,292 @@
+{
+ "description": "Questions about ml_notes.pdf (machine learning lecture notes). Evidence is labelled with a phrase from the page ('contains'), so labels do not depend on page numbers or chunk size.",
+ "questions": [
+  {
+   "id": "ml01",
+   "question": "What is machine learning",
+   "category": "text",
+   "answerable": true,
+   "relevant": [
+    {
+     "doc": "ml_notes.pdf",
+     "contains": "Machine learning is programming computers to optimize a performance criterion"
+    }
+   ],
+   "reference_answer": "Programming computers to optimize a performance criterion using example data or past experience.",
+   "key_points": [
+    "optimize a performance criterion",
+    "example data or past experience"
+   ],
+   "expected_numbers": []
+  },
+  {
+   "id": "ml02",
+   "question": "List out the ML models",
+   "category": "list",
+   "answerable": true,
+   "relevant": [
+    {
+     "doc": "ml_notes.pdf",
+     "contains": "The basic idea of Learning models has divided into three categories"
+    }
+   ],
+   "reference_answer": "Logical models, geometric models and probabilistic models.",
+   "key_points": [
+    "logical models",
+    "geometric models",
+    "probabilistic models"
+   ],
+   "expected_numbers": []
+  },
+  {
+   "id": "ml03",
+   "question": "What are the types of machine learning?",
+   "category": "list",
+   "answerable": true,
+   "relevant": [
+    {
+     "doc": "ml_notes.pdf",
+     "contains": "machine learning algorithms can be classified into three types"
+    }
+   ],
+   "reference_answer": "Supervised, unsupervised and reinforcement learning.",
+   "key_points": [
+    "supervised",
+    "unsupervised",
+    "reinforcement"
+   ],
+   "expected_numbers": []
+  },
+  {
+   "id": "ml04",
+   "question": "Who coined the term machine learning and when?",
+   "category": "text",
+   "answerable": true,
+   "relevant": [
+    {
+     "doc": "ml_notes.pdf",
+     "contains": "coined the term"
+    }
+   ],
+   "reference_answer": "Arthur Samuel, in 1959 while at IBM.",
+   "key_points": [
+    "Arthur Samuel",
+    "1959"
+   ],
+   "expected_numbers": [
+    1959
+   ]
+  },
+  {
+   "id": "ml05",
+   "question": "What is a decision tree?",
+   "category": "text",
+   "answerable": true,
+   "relevant": [
+    {
+     "doc": "ml_notes.pdf",
+     "contains": "Decision Trees are a type of Supervised Machine Learning"
+    }
+   ],
+   "reference_answer": "A supervised learning method where data is split by a parameter; decision nodes split the data and leaves are the outcomes.",
+   "key_points": [
+    "supervised",
+    "decision nodes",
+    "leaves"
+   ],
+   "expected_numbers": []
+  },
+  {
+   "id": "ml06",
+   "question": "What does ID3 stand for?",
+   "category": "text",
+   "answerable": true,
+   "relevant": [
+    {
+     "doc": "ml_notes.pdf",
+     "contains": "ID3 Stands for Iterative"
+    }
+   ],
+   "reference_answer": "Iterative Dichotomiser 3.",
+   "key_points": [
+    "Iterative Dichotomiser"
+   ],
+   "expected_numbers": [
+    3
+   ]
+  },
+  {
+   "id": "ml07",
+   "question": "What is CART?",
+   "category": "text",
+   "answerable": true,
+   "relevant": [
+    {
+     "doc": "ml_notes.pdf",
+     "contains": "A Classification and Regression Tree (CART) is a predictive algorithm"
+    }
+   ],
+   "reference_answer": "A Classification and Regression Tree: a decision tree algorithm that predicts a target variable from other values.",
+   "key_points": [
+    "classification and regression tree",
+    "predict"
+   ],
+   "expected_numbers": []
+  },
+  {
+   "id": "ml08",
+   "question": "What is supervised learning?",
+   "category": "text",
+   "answerable": true,
+   "relevant": [
+    {
+     "doc": "ml_notes.pdf",
+     "contains": "A training set of examples with the correct responses"
+    }
+   ],
+   "reference_answer": "Learning from a training set of examples with correct responses (targets), generalising to all inputs.",
+   "key_points": [
+    "training set",
+    "correct responses"
+   ],
+   "expected_numbers": []
+  },
+  {
+   "id": "ml09",
+   "question": "What is reinforcement learning?",
+   "category": "text",
+   "answerable": true,
+   "relevant": [
+    {
+     "doc": "ml_notes.pdf",
+     "contains": "Reinforcement learning is the problem of getting an agent to act"
+    }
+   ],
+   "reference_answer": "Getting an agent to act in the world so as to maximise its rewards, discovering which actions yield most reward.",
+   "key_points": [
+    "agent",
+    "rewards"
+   ],
+   "expected_numbers": []
+  },
+  {
+   "id": "ml10",
+   "question": "What is overfitting in decision trees?",
+   "category": "text",
+   "answerable": true,
+   "relevant": [
+    {
+     "doc": "ml_notes.pdf",
+     "contains": "Overfitting occurs when the tree takes into account a lot of noise"
+    }
+   ],
+   "reference_answer": "When the tree takes into account a lot of noise in the data.",
+   "key_points": [
+    "noise"
+   ],
+   "expected_numbers": []
+  },
+  {
+   "id": "ml11",
+   "question": "What is the goal of SVM?",
+   "category": "text",
+   "answerable": true,
+   "relevant": [
+    {
+     "doc": "ml_notes.pdf",
+     "contains": "the goal of SVM is to maximize this margin"
+    }
+   ],
+   "reference_answer": "To find the hyperplane with the maximum margin between the classes.",
+   "key_points": [
+    "maximize",
+    "margin"
+   ],
+   "expected_numbers": []
+  },
+  {
+   "id": "ml12",
+   "question": "What is the VC dimension?",
+   "category": "text",
+   "answerable": true,
+   "relevant": [
+    {
+     "doc": "ml_notes.pdf",
+     "contains": "also called the VC dimension of H"
+    }
+   ],
+   "reference_answer": "A measure of the complexity (capacity) of the hypothesis space H.",
+   "key_points": [
+    "complexity",
+    "hypothesis"
+   ],
+   "expected_numbers": []
+  },
+  {
+   "id": "ml13",
+   "question": "What is logistic regression used for?",
+   "category": "text",
+   "answerable": true,
+   "relevant": [
+    {
+     "doc": "ml_notes.pdf",
+     "contains": "Logistic regression is another supervised learning algorithm which is used to solve the classification"
+    }
+   ],
+   "reference_answer": "A supervised algorithm used for classification problems with binary or discrete outputs.",
+   "key_points": [
+    "classification"
+   ],
+   "expected_numbers": []
+  },
+  {
+   "id": "ml14",
+   "question": "What are the three elements of a learning system?",
+   "category": "list",
+   "answerable": true,
+   "relevant": [
+    {
+     "doc": "ml_notes.pdf",
+     "contains": "we must be knowing the three elements"
+    }
+   ],
+   "reference_answer": "Task (T), performance measure (P) and training experience (E).",
+   "key_points": [
+    "task",
+    "performance measure",
+    "training experience"
+   ],
+   "expected_numbers": []
+  },
+  {
+   "id": "ml15",
+   "question": "What is the exam date for this course?",
+   "category": "unanswerable",
+   "answerable": false,
+   "relevant": [],
+   "reference_answer": "Not in the document.",
+   "key_points": [],
+   "expected_numbers": []
+  },
+  {
+   "id": "ml16",
+   "question": "How do transformers use self-attention?",
+   "category": "unanswerable",
+   "answerable": false,
+   "relevant": [],
+   "reference_answer": "Not in the document.",
+   "key_points": [],
+   "expected_numbers": []
+  },
+  {
+   "id": "ml17",
+   "question": "What is the price of the textbook?",
+   "category": "unanswerable",
+   "answerable": false,
+   "relevant": [],
+   "reference_answer": "Not in the document.",
+   "key_points": [],
+   "expected_numbers": []
+  }
+ ]
+}

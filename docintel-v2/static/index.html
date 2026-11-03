@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DocIntel · Ask your PDFs</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%233459e0'/><path d='M10 8h8l5 5v11a2 2 0 0 1-2 2H10a2 2 0 0 1-2-2V10a2 2 0 0 1 2-2z' fill='white'/></svg>">
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand"><span class="logo">D</span>DocIntel</div>
+    <nav class="tabs">
+      <button class="tab active" data-tab="ask">Ask</button>
+      <button class="tab" data-tab="documents">Documents</button>
+    </nav>
+    <div class="topbar-right">
+      <a class="link" href="/docs" target="_blank">API docs</a>
+      <span id="status" class="pill"><span class="dot"></span><span id="status-text">connecting…</span></span>
+    </div>
+  </header>
+  <div id="banner" class="banner hidden"></div>
+
+  <!-- ================= ASK ================= -->
+  <main id="tab-ask" class="view ask-layout">
+    <aside class="sidebar">
+      <div class="label">Search in</div>
+      <div id="doc-filter"></div>
+      <label class="dropzone small" id="drop-small">
+        <input type="file" accept="application/pdf" multiple hidden>
+        <strong>+ Upload PDFs</strong>
+      </label>
+      <ul class="jobs" id="jobs-small"></ul>
+    </aside>
+
+    <section class="chat">
+      <div class="messages" id="messages">
+        <div class="empty" id="empty">
+          <div class="logo big">D</div>
+          <h1>Ask your documents</h1>
+          <p>Answers come only from your PDFs, with the document and page for every fact.
+             If the documents don't contain the answer, it says so.</p>
+          <div class="examples" id="examples"></div>
+        </div>
+      </div>
+      <form class="composer" id="composer">
+        <textarea id="question" rows="1" placeholder="Ask a question about your documents…"></textarea>
+        <button class="btn primary" id="ask-btn" type="submit">Ask</button>
+      </form>
+    </section>
+
+    <aside class="evidence">
+      <div class="panel-head"><strong>Evidence</strong><span class="muted">ranked by the reranker</span></div>
+      <div id="evidence" class="evidence-list"><p class="muted pad">Retrieved chunks for the selected answer appear here. Highlighted ones were cited.</p></div>
+    </aside>
+  </main>
+
+  <!-- ================= DOCUMENTS ================= -->
+  <main id="tab-documents" class="view page hidden">
+    <h1>Documents</h1>
+    <p class="muted" id="doc-summary"></p>
+    <label class="dropzone" id="drop-big">
+      <input type="file" accept="application/pdf" multiple hidden>
+      <strong>Drop PDFs here or click to upload</strong>
+      <span class="muted">Text, tables, charts and scanned pages are all indexed</span>
+    </label>
+    <ul class="jobs" id="jobs-big"></ul>
+    <table class="table" id="doc-table">
+      <thead><tr><th>Document</th><th>Pages</th><th>Chunks by type</th><th>Indexed in</th><th></th></tr></thead>
+      <tbody></tbody>
+    </table>
+  </main>
+
+  <!-- ================= MODALS ================= -->
+  <div class="modal hidden" id="modal">
+    <div class="modal-box">
+      <div class="modal-head"><strong id="modal-title"></strong><button class="btn ghost" id="modal-close">✕</button></div>
+      <div class="modal-body" id="modal-body"></div>
+    </div>
+  </div>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>

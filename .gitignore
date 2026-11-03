@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+docintel-v2/data/documents/
+docintel-v2/data/index/
+docintel-v2/data/eval_workspace/
+*.pdf
+.env
