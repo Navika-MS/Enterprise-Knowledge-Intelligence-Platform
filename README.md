@@ -12,7 +12,7 @@ A fully local Retrieval-Augmented Generation system that turns PDFs into a searc
 - **Abstention:** refuses questions the evidence doesn't cover.
 - **Evaluation pipeline:** retrieval, citation, grounding, numerical, abstention and latency metrics, plus failure analysis.
 - **Simple UI:** a plain HTML frontend, plus a FastAPI Swagger UI at `/docs`.
-  ## Screenshots
+## Screenshots
 ![Cited answer and refusal](Enterprise-Knowledge-Intelligence-Platform-v2/docs/answer.PNG)
 ![Evidence highlighted on the PDF page](Enterprise-Knowledge-Intelligence-Platform-v2/docs/evidance.PNG)
 
