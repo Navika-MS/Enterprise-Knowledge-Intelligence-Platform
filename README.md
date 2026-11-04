@@ -1,4 +1,4 @@
-#Evidence-Grounded PDF Question Answering (RAG)
+##Evidence-Grounded PDF Question Answering (RAG)
 
 A fully local Retrieval-Augmented Generation system that turns PDFs into a searchable knowledge base and answers questions with page citations. If the documents don't support an answer, it refuses instead of guessing. It runs entirely on a CPU laptop, with no cloud APIs.
 
