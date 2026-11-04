@@ -1,4 +1,4 @@
-# DocIntel: Evidence-Grounded PDF Question Answering (RAG)
+#Evidence-Grounded PDF Question Answering (RAG)
 
 A fully local Retrieval-Augmented Generation system that turns PDFs into a searchable knowledge base and answers questions with page citations. If the documents don't support an answer, it refuses instead of guessing. It runs entirely on a CPU laptop, with no cloud APIs.
 
@@ -12,8 +12,9 @@ A fully local Retrieval-Augmented Generation system that turns PDFs into a searc
 - **Abstention:** refuses questions the evidence doesn't cover.
 - **Evaluation pipeline:** retrieval, citation, grounding, numerical, abstention and latency metrics, plus failure analysis.
 - **Simple UI:** a plain HTML frontend, plus a FastAPI Swagger UI at `/docs`.
-- ![Cited answer and refusal](Enterprise-Knowledge-Intelligence-Platform-v2/docs/answer.png)
-- ![Evidence highlighted on the PDF page](Enterprise-Knowledge-Intelligence-Platform-v2/docs/evidence.png)
+  ## Screenshots
+![Cited answer and refusal](Enterprise-Knowledge-Intelligence-Platform-v2/docs/answer.PNG)
+![Evidence highlighted on the PDF page](Enterprise-Knowledge-Intelligence-Platform-v2/docs/evidance.PNG)
 
 ## Architecture
 ```
